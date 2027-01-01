@@ -23,6 +23,13 @@
 
 ## 2. Git & Branching Workflow
 - **Branch Model:** Only `main` currently exists; do not create `main-dev` for this workflow.
+- **Remote/Cloud Agent Promotion:** Without local GPG/SSH signing keys, never create `main-dev`; if it exists, PR from it to `main`; if absent, use a task branch from `main` and PR directly to `main`. Merge through GitHub only after `@genidma`'s explicit permission; never merge locally.
+  - **Update attribution:**
+    - lead implementation:
+        - Copilot, powered by Copilot SDK in VS Code
+    - supports:
+        - None
+    - 🤝 **Operator:** @genidma
 - **Issue Tracking:** Reference a GitHub issue in commits only after verifying that it exists.
 - **Release / CI Notes:** Review current workflows before assuming deployment behavior; do not deploy without approval.
 
@@ -45,3 +52,7 @@
 > 🤖 **Signed:** Copilot, powered by Copilot SDK in VS Code
 > ✏️ **Updated:** Replaced copied template placeholders and the host-specific path example with repo-specific, public-safe guidance while preserving the original guardrail topics.
 > 📅 **Date/Time:** December 28, 2026 — 11:06 AM EST / 16:06 UTC
+
+> 🤖 **Signed:** Copilot, powered by Copilot SDK in VS Code
+> ✏️ **Updated:** Added remote/cloud PR promotion guidance without creating `main-dev`; GitHub merges require explicit requester permission.
+> 📅 **Date/Time:** January 1, 2027 — 6:19 AM EST / 11:19 UTC
